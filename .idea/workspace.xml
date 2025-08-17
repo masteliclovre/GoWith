@@ -5,7 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="828df313-1cfe-4463-8076-b3c26ff664b6" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/TripCard.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/TripForm.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/TripList.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/types/trip.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,6 +25,9 @@
   &quot;associatedIndex&quot;: 7
 }</component>
   <component name="ProjectId" id="31Nwk3q8ZS9PHe0yqJJuJGLmtyb" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -55,7 +61,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1755377977867</updated>
-      <workItem from="1755377978956" duration="2392000" />
+      <workItem from="1755377978956" duration="2820000" />
     </task>
     <servers />
   </component>
